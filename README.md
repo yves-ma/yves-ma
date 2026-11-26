@@ -17,7 +17,7 @@
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 #### Frontend
 <p align="left">
@@ -54,7 +54,7 @@
 
 ---
 
-### 🌐 Connect with Me
+###  Connect with Me
 
 <div align="center">
   <a href="mailto:mazimpakayves@gmail.com">
