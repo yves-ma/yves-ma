@@ -14,6 +14,7 @@
 - Ask me about **JavaScript, React, Express, NestJS, MySQL, Prisma**
 - How to reach me: **mazimpakayves@gmail.com**
 - Fun fact: **I love building scalable and maintainable applications**
+- Portfolio: **https://yvesma.vercel.app**
 
 ---
 
